@@ -7,7 +7,6 @@ import Compose from '../components/Compose';
 import Icon from '../components/Icon';
 import Logo from '../components/Logo';
 import Row from '../components/Row';
-// import { ThemeSwitch } from '../components/Theme';
 import { fmtDate } from '../utils';
 
 const FOLDERS = [
@@ -70,7 +69,6 @@ export default function Mailbox() {
             </NavLink>
           ))}
         </nav>
-        {/* <ThemeSwitch /> */}
         <div className="me"><Avatar name={user.nom} size={38} /><div><b>{user.nom}</b><small>{user.email}</small></div></div>
         <button className="btn-out" onClick={logout}><Icon name="logout" size={17} />Déconnexion</button>
       </aside>
