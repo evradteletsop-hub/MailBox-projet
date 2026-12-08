@@ -50,7 +50,7 @@ export default function Home() {
         <Logo />
         <nav className="hlinks"><a href="#fonctionnalites">Fonctionnalités</a><a href="#securite">Sécurité</a><a href="#apercu">Aperçu</a></nav>
         <div className="hr">
-          {/* <ThemeBtn /> */}
+          <ThemeBtn />
           {user ? <Link className="gbtn sm" to="/app/reception">Ouvrir ma boîte</Link> : (
             <>
               <Link className="hlogin" to="/connexion">Connexion</Link>
