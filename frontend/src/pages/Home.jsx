@@ -12,7 +12,6 @@ const DEMO = [
   { dossier: 'inbox', lu: 0, epingle: 0, favori: 0, expediteur_nom: 'Inès Bernard', objet: 'Invitation anniversaire', contenu: 'Tu es invité(e) à mon anniversaire samedi soir…', t: '22 nov.' },
 ];
 
-// Aperçu statique de l'application (décoratif)
 function Preview() {
   const nav = [['inbox', 'Boîte de réception', 4], ['star', 'Favoris', 3], ['send', 'Messages envoyés'], ['file', 'Brouillons', 2], ['archive', 'Archives'], ['trash', 'Corbeille']];
   return (
