@@ -7,7 +7,6 @@ import Compose from '../components/Compose';
 import Icon from '../components/Icon';
 import Logo from '../components/Logo';
 import Row from '../components/Row';
-// import { ThemeSwitch } from '../components/Theme';
 import { fmtDate } from '../utils';
 
 const FOLDERS = [
