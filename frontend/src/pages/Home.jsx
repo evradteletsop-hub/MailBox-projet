@@ -2,8 +2,7 @@ import { Link } from 'react-router-dom';
 import { useAuth } from '../AuthContext';
 import Icon from '../components/Icon';
 import Logo from '../components/Logo';
-import Row from '../components/Row';
-import { ThemeBtn, ThemeSwitch } from '../components/Theme';
+import Row from '../components/
 
 const DEMO = [
   { dossier: 'inbox', lu: 0, epingle: 1, favori: 0, expediteur_nom: 'Sophie Martin', objet: 'Réunion de projet demain', contenu: 'Je te confirme la réunion de demain à 10h…', t: '10:42', sel: true },
